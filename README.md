@@ -14,7 +14,7 @@
 
 <img src="docs/media/gazebo_harmonic_sim.gif" alt="F1Tenth Gazebo Harmonic Simulation" width="80%" />
 
-<sub>Live recording of the migrated F1Tenth car running on <code>track_porto</code> inside Gazebo Harmonic.</sub>
+<sub>Live recording of the migrated F1Tenth car running on <code>track_barca</code> inside Gazebo Harmonic with live ZED RGB camera and Hokuyo 2D Lidar feeds.</sub>
 
 </div>
 
