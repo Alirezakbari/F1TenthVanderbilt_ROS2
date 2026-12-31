@@ -1,0 +1,19 @@
+# ROS 2 / colcon artifacts
+build/
+install/
+log/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Editor / OS artifacts
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Large bag files
+*.bag
